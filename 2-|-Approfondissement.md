@@ -66,7 +66,7 @@ Source : [Wikipedia Fonction logique](https://fr.wikipedia.org/wiki/Fonction_log
 
 ### Que peut-on faire ?
 
-Avec des portes logiques, vous pouvez littéralement simuler un ordinateur dans un programme (peut-être le mien ?) ou même créer une IA (intelligence artificielle).
+Avec des portes logiques, vous pouvez littéralement simuler un ordinateur dans un programme (peut-être le mien ?) ou même créer une IA (intelligence artificielle) ou alors, carrément faire un ordinateur.
 ***
 
 ## C'était court, mais j'ai voulu simplifier au max.
