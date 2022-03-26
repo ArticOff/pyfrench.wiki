@@ -6,26 +6,27 @@ Pyfrench peut aussi faire des maths et de la logique
 
 ### Exemple
 ```python
-from pyfrench import afficher, maths, logique, Vrai, demander
+from pyfrench import *
 
-pi = maths.Pi(10)
+pi = round(maths.pi, 10)
 
 while Vrai:
 
     pi_demandé = demander('Entrez les 10 premières décimales de pi')
 
-    if logique.différentDe(pi_demandé, pi):
-        afficher('Dommage !\nPi est égale à {}'.format(pi))
+    if logique.différentDe(float(pi_demandé), pi):
+        retour.attention('Dommage !\nPi est égale à {}'.format(pi))
 
     else:
-        afficher('GG, vous connaissez les 10 premières décimales de pi !')
+        retour.succes('GG, vous connaissez les 10 premières décimales de pi !')
+        break
 ```
 
 Ceci était un exemple pour savoir les décimales de pi.
 Voici un exemple de *porte logique*
 
 ```python
-from pyfrench import logique
+from pyfrench import *
 
 true = 1
 false = 0
