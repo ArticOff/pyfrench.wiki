@@ -89,3 +89,5 @@ Pouvez-vous suivre le rythme ?
 En cas d'erreur, rejoignez le [Discord](https://discord.gg/GM2wSefRUT) ou faites un [rapport d'erreur](https://github.com/ArticOff/pyfrench/issues).
 
 ❤️ 
+
+❤️ 
